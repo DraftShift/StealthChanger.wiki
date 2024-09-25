@@ -68,8 +68,6 @@ You will likely need help with belts, make sure to decide on if you will use the
 
 ## Affiliate Links
 
-Note: The UK and US links for pins do not have threads so should not be used if you plan to screw the pins in place.
-
 | Parts   	  | Link 1     | Link 2    | Link 3    |
 |-----------  |------------|-----------|-----------|
 | Bushing 	  | [AliExpress](https://s.click.aliexpress.com/e/_Dmsh3LJ) | [US Amazon](https://amzn.to/3RAjKtY) | [UK Amazon](https://amzn.to/48jnoPO) | 
